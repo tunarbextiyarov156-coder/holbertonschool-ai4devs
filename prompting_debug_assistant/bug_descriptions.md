@@ -48,3 +48,19 @@ The program uses `.upper()` on the result of `products.get()`. When a product is
 
 **Expected Result:**  
 The program should display the product name in uppercase when it exists and show a friendly message when it cannot find the product.
+---
+
+## Bug 4 – bug4.java
+
+**Intended Behavior:**  
+Print all items in a shopping list exactly once.
+
+**Language:** Java
+
+**Issue Type:** Off-by-One Error (Loop Error)
+
+**Description:**  
+The for loop uses `i <= items.length` instead of `i < items.length`. This causes the program to access an array index that does not exist, resulting in an ArrayIndexOutOfBoundsException.
+
+**Expected Result:**  
+The program should print all five shopping list items without producing an exception.
