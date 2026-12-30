@@ -1,4 +1,3 @@
-
 # Intended: calculate the average of a list of scores.
 
 def calculate_average(scores):
